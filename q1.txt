@@ -1,0 +1,7 @@
+create login page using html program , check 6 possible test cases . create folder upload 6 screenshots
+correct
+correct un,w ass
+multiple
+mutilpe password time out
+log out successfully
+password credentials
